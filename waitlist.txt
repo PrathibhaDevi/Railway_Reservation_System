@@ -1,0 +1,5 @@
+14|4|1AC
+alpha|24/05/2007|F|18| L| M| U
+beta|22/03/2006|M|20| M| U|SL
+gamma|24/05/2007|M|18| U|SL|SU
+delta|22/03/2006|M|20|SL|SU| L
